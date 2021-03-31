@@ -473,3 +473,12 @@ const pipe = (...fns) => (value) => fns.reduce((v, fn) => fn(v), value);
 
 
 const unique = (arr) => [...new Set(arr)];
+
+
+const debounce = (fn, delay) => {
+  let timer;
+  return (...args) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn(...args), delay);
+  };
+};
