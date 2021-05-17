@@ -496,3 +496,6 @@ async function fetchJSON(url, options = {}) {
 
 const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
   new Intl.NumberFormat(locale, { style: 'currency', currency }).format(amount);
+
+
+const pipe = (...fns) => (value) => fns.reduce((v, fn) => fn(v), value);
