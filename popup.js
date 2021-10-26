@@ -560,3 +560,7 @@ const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
 
 const parseQueryString = (search = window.location.search) =>
   Object.fromEntries(new URLSearchParams(search));
+
+
+const toKebabCase = (str) =>
+  str.replace(/([a-z])([A-Z])/g, '$1-$2').toLowerCase();
