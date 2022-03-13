@@ -579,3 +579,6 @@ const groupBy = (arr, key) =>
 
 const isValidEmail = (email) =>
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+
+const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
