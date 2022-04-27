@@ -582,3 +582,7 @@ const isValidEmail = (email) =>
 
 
 const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
+
+
+const queryParams = (params) =>
+  '?' + new URLSearchParams(params).toString();
