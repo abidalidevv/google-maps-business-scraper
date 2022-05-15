@@ -589,3 +589,7 @@ const queryParams = (params) =>
 
 
 const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
+
+
+const toKebabCase = (str) =>
+  str.replace(/([a-z])([A-Z])/g, '$1-$2').toLowerCase();
