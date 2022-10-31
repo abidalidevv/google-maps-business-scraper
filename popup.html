@@ -1461,3 +1461,25 @@
   <script src="main.js" defer></script>
 </body>
 </html>
+
+
+<form action="/submit" method="post" novalidate>
+  <div class="form-group">
+    <label for="name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+    <input type="text" id="name" name="name" class="form-input"
+           autocomplete="name" required aria-required="true"
+           placeholder="John Doe">
+  </div>
+  <div class="form-group">
+    <label for="email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+    <input type="email" id="email" name="email" class="form-input"
+           autocomplete="email" required aria-required="true"
+           placeholder="john@example.com">
+  </div>
+  <div class="form-group">
+    <label for="message" class="form-label">Message</label>
+    <textarea id="message" name="message" class="form-input"
+              rows="5" placeholder="Your message..."></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary">Send Message</button>
+</form>
