@@ -687,3 +687,6 @@ const parseQueryString = (search = window.location.search) =>
 
 const capitalize = (str) =>
   str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
+
+
+const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
