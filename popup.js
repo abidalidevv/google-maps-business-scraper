@@ -690,3 +690,6 @@ const capitalize = (str) =>
 
 
 const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
