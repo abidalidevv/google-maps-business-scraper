@@ -730,3 +730,6 @@ const throttle = (fn, limit) => {
     }
   };
 };
+
+
+const unique = (arr) => [...new Set(arr)];
