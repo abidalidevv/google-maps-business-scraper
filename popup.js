@@ -801,3 +801,15 @@ const copyToClipboard = async (text) => {
 
 
 const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
+
+
+const throttle = (fn, limit) => {
+  let inThrottle;
+  return (...args) => {
+    if (!inThrottle) {
+      fn(...args);
+      inThrottle = true;
+      setTimeout(() => (inThrottle = false), limit);
+    }
+  };
+};
