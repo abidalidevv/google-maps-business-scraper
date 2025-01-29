@@ -798,3 +798,6 @@ const copyToClipboard = async (text) => {
     document.body.removeChild(el);
   }
 };
+
+
+const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
