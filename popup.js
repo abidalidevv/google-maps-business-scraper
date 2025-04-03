@@ -823,3 +823,7 @@ const chunk = (arr, size) =>
 
 const isValidEmail = (email) =>
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+
+const queryParams = (params) =>
+  '?' + new URLSearchParams(params).toString();
