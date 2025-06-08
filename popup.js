@@ -846,3 +846,17 @@ const retry = async (fn, attempts = 3, delay = 500) => {
 
 
 const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
+
+
+const copyToClipboard = async (text) => {
+  if (navigator.clipboard) {
+    await navigator.clipboard.writeText(text);
+  } else {
+    const el = document.createElement('textarea');
+    el.value = text;
+    document.body.appendChild(el);
+    el.select();
+    document.execCommand('copy');
+    document.body.removeChild(el);
+  }
+};
